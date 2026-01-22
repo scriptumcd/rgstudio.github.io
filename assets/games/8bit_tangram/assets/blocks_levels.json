@@ -1,0 +1,3609 @@
+[
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 5,
+        "rows": 11,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 7,
+        "rows": 5,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "C",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "C",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "C",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "C",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "B",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "A",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "A",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "B",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "B",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "A",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "B",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "A",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "A",
+                "color": 4244503348
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 7,
+        "rows": 8,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "A",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "C",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "A",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "A",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "A",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "C",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "C",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "A",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "A",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "A",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "C",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "C",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "C",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "B",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "B",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "B",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "D",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "D",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "B",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "B",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "B",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "D",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "D",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "B",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "B",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "",
+                "color": 4292880411
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 9,
+        "rows": 9,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "B",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "B",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "A",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "A",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "B",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "C",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "A",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "A",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "C",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "C",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 4279060385
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4284513675
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4284513675
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 5,
+        "rows": 6,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "A",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "A",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "A",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "A",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 6,
+        "rows": 8,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "C",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "B",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "B",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "C",
+                "color": 4288836357
+            },
+            {
+                "shapeId": "C",
+                "color": 4288836357
+            },
+            {
+                "shapeId": "",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "B",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "B",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "B",
+                "color": 4288836357
+            },
+            {
+                "shapeId": "C",
+                "color": 4288836357
+            },
+            {
+                "shapeId": "",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "A",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "A",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4286119805
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "A",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 4278483464
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 6,
+        "rows": 6,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 4289955080
+            },
+            {
+                "shapeId": "",
+                "color": 4289955080
+            },
+            {
+                "shapeId": "",
+                "color": 4289955080
+            },
+            {
+                "shapeId": "",
+                "color": 4289955080
+            },
+            {
+                "shapeId": "",
+                "color": 4289955080
+            },
+            {
+                "shapeId": "",
+                "color": 4289955080
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "A",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "A",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "A",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "A",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "B",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "C",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "B",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 8,
+        "rows": 7,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "A",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "A",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "C",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "C",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "C",
+                "color": 4287048196
+            },
+            {
+                "shapeId": "A",
+                "color": 4287048196
+            },
+            {
+                "shapeId": "A",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "B",
+                "color": 4287048196
+            },
+            {
+                "shapeId": "D",
+                "color": 4287048196
+            },
+            {
+                "shapeId": "D",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "B",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "B",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "D",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "",
+                "color": 4291444744
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "B",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "D",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "D",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            },
+            {
+                "shapeId": "",
+                "color": 4291462664
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 5,
+        "rows": 10,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294941132
+            },
+            {
+                "shapeId": "",
+                "color": 4294941132
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294941132
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294941132
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291598694
+            },
+            {
+                "shapeId": "",
+                "color": 4291598694
+            },
+            {
+                "shapeId": "",
+                "color": 4291598694
+            },
+            {
+                "shapeId": "",
+                "color": 4291598694
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4291585587
+            },
+            {
+                "shapeId": "A",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "A",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "A",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "A",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "D",
+                "color": 4291585587
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "B",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "D",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "D",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "C",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "C",
+                "color": 4291585587
+            },
+            {
+                "shapeId": "C",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291585587
+            },
+            {
+                "shapeId": "",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "",
+                "color": 4284887808
+            },
+            {
+                "shapeId": "",
+                "color": 4291585587
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 5,
+        "rows": 5,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "C",
+                "color": 4284913971
+            },
+            {
+                "shapeId": "C",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "B",
+                "color": 4284913971
+            },
+            {
+                "shapeId": "B",
+                "color": 4281558528
+            },
+            {
+                "shapeId": "C",
+                "color": 4284913971
+            },
+            {
+                "shapeId": "C",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "D",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "D",
+                "color": 4284913971
+            },
+            {
+                "shapeId": "D",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "C",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "A",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "A",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "A",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "A",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "",
+                "color": 4294927923
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 7,
+        "rows": 9,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4288217088
+            },
+            {
+                "shapeId": "A",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "A",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "A",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "A",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "D",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "D",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4288217088
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4288217088
+            },
+            {
+                "shapeId": "D",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "D",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "D",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "D",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 7,
+        "rows": 9,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "C",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "C",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "C",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "B",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "C",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "B",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "B",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "B",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "D",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "B",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "A",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "D",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "D",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "A",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "A",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "",
+                "color": 4278216243
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291585587
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291585587
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 8,
+        "rows": 6,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "B",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "B",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "A",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "B",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "B",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "A",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "A",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "D",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "D",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "D",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "E",
+                "color": 4294961979
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "D",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "E",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "E",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4288230144
+            },
+            {
+                "shapeId": "",
+                "color": 4288230144
+            },
+            {
+                "shapeId": "",
+                "color": 4288230144
+            },
+            {
+                "shapeId": "C",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "D",
+                "color": 4283215696
+            },
+            {
+                "shapeId": "E",
+                "color": 4288230144
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "C",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "C",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "",
+                "color": 4291585536
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 9,
+        "rows": 7,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "A",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "A",
+                "color": 4278190080
+            },
+            {
+                "shapeId": "A",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "C",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "A",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "A",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "D",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4294198070
+            },
+            {
+                "shapeId": "C",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "D",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "B",
+                "color": 4291557832
+            },
+            {
+                "shapeId": "C",
+                "color": 4291557832
+            },
+            {
+                "shapeId": "",
+                "color": 4291557832
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4281571635
+            },
+            {
+                "shapeId": "B",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "B",
+                "color": 4291557832
+            },
+            {
+                "shapeId": "E",
+                "color": 4291557832
+            },
+            {
+                "shapeId": "",
+                "color": 4291557832
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 4281571635
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4281571635
+            },
+            {
+                "shapeId": "",
+                "color": 4281571635
+            },
+            {
+                "shapeId": "E",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "E",
+                "color": 4281571635
+            },
+            {
+                "shapeId": "E",
+                "color": 4281571635
+            },
+            {
+                "shapeId": "",
+                "color": 4281571635
+            },
+            {
+                "shapeId": "",
+                "color": 4284926976
+            },
+            {
+                "shapeId": "",
+                "color": 4281571635
+            },
+            {
+                "shapeId": "",
+                "color": 4281571635
+            }
+        ]
+    },
+    {
+        "boardCellStyle": {
+            "emptyCellColor": 4294902015,
+            "radius": 0.0,
+            "padding": 0.0,
+            "borderColor": 0,
+            "borderWidth": 0.0
+        },
+        "cols": 12,
+        "rows": 12,
+        "cells": [
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "D",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "B",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "B",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "D",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "C",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "B",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "A",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "A",
+                "color": 4294435368
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "D",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "C",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "B",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "B",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "A",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "A",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "D",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "C",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "C",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "C",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4280391411
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "E",
+                "color": 4281545523
+            },
+            {
+                "shapeId": "E",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "E",
+                "color": 4281545523
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294928221
+            },
+            {
+                "shapeId": "",
+                "color": 4294928221
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294386709
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294928221
+            },
+            {
+                "shapeId": "",
+                "color": 4294928221
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294928221
+            },
+            {
+                "shapeId": "",
+                "color": 4294928221
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294928221
+            },
+            {
+                "shapeId": "",
+                "color": 4294928221
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 4294956467
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            },
+            {
+                "shapeId": "",
+                "color": 0
+            }
+        ]
+    }
+]

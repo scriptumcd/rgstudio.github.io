@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Winged words</title>
+	<meta charset="UTF-8">
+	<meta id="viewport" name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no, viewport-fit=cover" />
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="mobile-web-app-capable" content="yes">
+
+	<link rel="preload" href="assets/fonts/UIFont.ttf" as="font" crossorigin="anonymous">
+	<link rel="preload" href="assets/fonts/Bitter-SemiBold.ttf" as="font" crossorigin="anonymous">
+
+	<style>
+		@font-face {
+			font-family: UIFont;
+			src: url("assets/fonts/UIFont.ttf");
+		}
+
+		@font-face {
+			font-family: TileFont;
+			src: url("assets/fonts/Bitter-SemiBold.ttf");
+		}
+
+		html,
+		body {
+			margin: 0;
+			padding: 0;
+			height: 100%;
+			width: 100%;
+			overflow: hidden;
+			user-select: none;
+			touch-action: none;
+			-webkit-touch-callout: none;
+			-ms-touch-action: none;
+			-webkit-text-size-adjust: none;
+			text-size-adjust: none;
+			background-color: black;
+			/* font-family: 'UIFont', 'TileFont'; */
+		}
+	</style>
+
+
+	<!-- <script src="https://yandex.ru/games/sdk/v2"></script>
+	<script>
+		if ((typeof YaGames != "undefined") && YaGames) {
+			console.log('Initializing Yandex SDK...');
+			window._ysdkInitPromise = YaGames.init().then(ysdk => {
+				console.log('Yandex SDK initialized');
+				window._ysdk = ysdk;
+				return ysdk;
+			})
+			.catch((err) => {
+				console.log(`Yandex SDK initialization failed ${err}`);
+				throw err;
+			});		
+		}
+		else {
+			console.log('Yandex SDK not found');
+		}
+	</script> -->
+
+
+  <script type="module" crossorigin src="./assets/index-Br5x10PB.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/phaser-BwlIrsyK.js">
+</head>
+
+<body>
+	<!-- <div style="font-family: UIFont; position: absolute; visibility: hidden;">font</div>
+	<div style="font-family: TileFont; position: absolute; visibility: hidden;">font</div> -->
+	<script>
+		document.addEventListener('contextmenu', event => {
+			event.preventDefault();
+		});
+	</script>
+</body>
+
+</html>

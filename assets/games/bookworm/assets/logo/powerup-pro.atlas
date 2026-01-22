@@ -1,0 +1,20 @@
+
+powerup-pro.png
+size: 500,161
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+token
+  rotate: false
+  xy: 2, 2
+  size: 357, 157
+  orig: 357, 157
+  offset: 0, 0
+  index: -1
+wing
+  rotate: false
+  xy: 361, 9
+  size: 137, 150
+  orig: 137, 150
+  offset: 0, 0
+  index: -1

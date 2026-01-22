@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Blue head</title>
+	<meta charset="UTF-8">
+	<meta id="viewport" name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no, viewport-fit=cover" />
+	<meta name="mobile-web-app-capable" content="yes">	
+
+	<style>
+		html,
+		body {
+			margin: 0;
+			padding: 0;
+			height: 100%;
+			width: 100%;
+			overflow: hidden;
+			/* Отключаем лонгтап на IOS */ 
+			-webkit-touch-callout:none; 
+			-webkit-user-select:none; 
+			-khtml-user-select:none; 
+			-moz-user-select:none; 
+			-ms-user-select:none; 
+			user-select:none; 
+			-webkit-tap-highlight-color:rgba(0,0,0,0); 			
+			touch-action: none;
+			-ms-touch-action: none;
+			-webkit-text-size-adjust: none;
+			text-size-adjust: none;
+			background-image: url('assets/cover.png');
+		}
+
+		canvas {
+			box-shadow: 0px 0px 20px 10px rgba(0, 0, 0, 0.5);
+		}
+
+	</style>
+
+
+	<!-- <script src="/sdk.js"></script>
+	<script>
+		if (window.YaGames) {
+			window._ysdkInitPromise = window.YaGames.init().then(ysdk => {
+				console.info('Yandex Games SDK initialized');
+				window._ysdk = ysdk;
+				// ysdk.adv.showFullscreenAdv();
+				return ysdk;
+			});
+		}
+		else {
+			console.warn('No Yandex Games SDK found');
+		}
+	</script> -->
+
+
+  <script type="module" crossorigin src="./assets/index-76LqV295.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/phaser-Czalh8lr.js">
+</head>
+
+<body>
+	<script>
+		document.addEventListener('contextmenu', event => {
+			event.preventDefault();
+		});
+	</script>
+</body>
+
+</html>

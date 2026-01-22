@@ -1,0 +1,50 @@
+
+
+.dialogCloseButton:active {
+    transform: scale(0.9);
+    transition-duration: 180ms;
+}
+
+.lb{
+    border-collapse: collapse;
+    width: 100%;
+    /* background-color: aquamarine; */
+}
+
+.lb td {
+    border-bottom: #dddddd 1px solid;
+}
+
+.lb .lb_the_player {
+    background-color: bisque;
+}
+
+.lb .lb_rank {
+    text-align: center;
+    padding-left: 12px;
+}
+
+.lb .lb_avatar {
+    text-align: center;
+}
+
+.lb_avatar img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    /* padding-let: 16px; */
+    padding: 8px 16px;
+}
+
+.lb .lb_player_name {
+    text-align: left;
+    font-weight: bold;
+    width: 100%;
+}
+
+.lb .lb_score {
+    text-align: right;
+    padding-right: 8px;
+}
+
+
